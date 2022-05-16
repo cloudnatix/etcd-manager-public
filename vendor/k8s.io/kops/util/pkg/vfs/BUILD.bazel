@@ -1,4 +1,4 @@
-load("@io_bazel_rules_go//go:def.bzl", "go_library")
+load("@io_bazel_rules_go//go:def.bzl", "go_library", "go_test")
 
 go_library(
     name = "go_default_library",
@@ -20,10 +20,11 @@ go_library(
         "vfssync.go",
         "writeoption.go",
     ],
-    importmap = "kope.io/etcd-manager/vendor/k8s.io/kops/util/pkg/vfs",
     importpath = "k8s.io/kops/util/pkg/vfs",
     visibility = ["//visibility:public"],
     deps = [
+        "//pkg/try:go_default_library",
+        "//util/pkg/hashing:go_default_library",
         "//vendor/github.com/aws/aws-sdk-go/aws:go_default_library",
         "//vendor/github.com/aws/aws-sdk-go/aws/awserr:go_default_library",
         "//vendor/github.com/aws/aws-sdk-go/aws/credentials:go_default_library",
@@ -49,7 +50,14 @@ go_library(
         "//vendor/k8s.io/apimachinery/pkg/util/wait:go_default_library",
         "//vendor/k8s.io/client-go/util/homedir:go_default_library",
         "//vendor/k8s.io/klog:go_default_library",
-        "//vendor/k8s.io/kops/pkg/try:go_default_library",
-        "//vendor/k8s.io/kops/util/pkg/hashing:go_default_library",
     ],
+)
+
+go_test(
+    name = "go_default_test",
+    srcs = [
+        "s3context_test.go",
+        "s3fs_test.go",
+    ],
+    embed = [":go_default_library"],
 )
