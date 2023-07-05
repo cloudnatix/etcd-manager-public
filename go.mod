@@ -74,24 +74,24 @@ replace k8s.io/code-generator => k8s.io/code-generator v0.0.0-20190612205613-18d
 replace k8s.io/cli-runtime => k8s.io/cli-runtime v0.0.0-20190819144027-541433d7ce35
 
 require (
-	cloud.google.com/go v0.34.0
+	cloud.google.com/go/compute/metadata v0.2.3
 	github.com/aliyun/alibaba-cloud-sdk-go v1.60.290
 	github.com/aws/aws-sdk-go v1.30.16
 	github.com/blang/semver v3.5.1+incompatible
 	github.com/coreos/etcd v3.3.13+incompatible
 	github.com/denverdino/aliyungo v0.0.0-20180409134525-ed76a3738861 // indirect
 	github.com/digitalocean/godo v1.19.0
-	github.com/golang/protobuf v1.3.2
+	github.com/golang/protobuf v1.5.3
 	github.com/gophercloud/gophercloud v0.7.1-0.20200116011225-46fdd1830e9a
-	github.com/pkg/sftp v0.0.0-20180127012644-738e088bbd93 // indirect
-	golang.org/x/net v0.0.0-20200202094626-16171245cfb2
-	golang.org/x/oauth2 v0.0.0-20190402181905-9f3314589c9a
-	google.golang.org/api v0.0.0-20181220000619-583d854617af
-	google.golang.org/grpc v1.17.0
+	golang.org/x/net v0.9.0
+	golang.org/x/oauth2 v0.7.0
+	google.golang.org/api v0.114.0
+	google.golang.org/grpc v1.54.0
+	google.golang.org/grpc/examples v0.0.0-20230705174746-11feb0a9afd8 // indirect
 	gopkg.in/gcfg.v1 v1.2.3
 	gopkg.in/warnings.v0 v0.1.2 // indirect
 	gopkg.in/yaml.v2 v2.2.7
-	honnef.co/go/tools v0.0.1-2019.2.3
+	honnef.co/go/tools v0.1.3
 	k8s.io/apimachinery v0.0.0
 	k8s.io/client-go v11.0.1-0.20190409021438-1a26190bd76a+incompatible
 	k8s.io/klog v1.0.0
